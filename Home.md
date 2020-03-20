@@ -10,11 +10,11 @@
 ## DotED Resources
 * [DotED Support Library on ACCD website](http://citl.artcenter.edu/dtl/support-services/)
 * [DotED Video Tutorials](http://citl.artcenter.edu/dtl/video-tutorials/)
-Creating [Group Discussions and Forums](https://help.blackboard.com/Learn/Student/Interact/Discussions/Forums) (are available via DotED but there are currently no tutorials - Blackboard is a similar platform to DotED and they have a lot of tutorials)
+* [Creating Group Discussions and Forums](https://help.blackboard.com/Learn/Student/Interact/Discussions/Forums) (are available via DotED but there are currently no tutorials - Blackboard is a similar platform to DotED and they have a lot of tutorials)
 
-Teaching Online Links
-Linkedin Learning “Teaching Online, Synchronous Courses” - Lynda.com - sent from Sylviose
-Online Teaching Art and Design Studio Instruction in the Age of Social Distancing Facebook Page 
-Discord App Chat for Teaching Online to support instructors who need to switch to online classes. People are sharing their experience, etc… from Guillaume Aretos
-Summarized Teaching Online Topics → Trello Board from Guillaume Aretos (Chair of Entertainment Design)
+## Teaching Online Links
+* [Linkedin Learning “Teaching Online, Synchronous Courses”](https://www.lynda.com/Higher-Education-tutorials/Welcome/502050/567795-4.html?org=artcenter.edu) - Lynda.com - sent from Sylviose
+* [Online Teaching Art and Design Studio Instruction in the Age of Social Distancing Facebook Page ](https://www.facebook.com/groups/onlineartanddesigninstruction/)
+* [Discord App Chat for Teaching Online](https://discord.gg/6b7SBWV) 
+*[ → Trello Board](https://trello.com/b/oUTh70pr/teaching-online-best-practices-links-notes) (from Guillaume Aretos Chair of Entertainment Design)
 
